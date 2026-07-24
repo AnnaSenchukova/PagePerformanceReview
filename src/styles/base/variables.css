@@ -1,0 +1,14 @@
+:root {
+  /* Color */
+  --color-bg: red;
+
+  --color-text-dark: #000000;
+
+  /* Typography */
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+
+  /* Container */
+  --container-space: 16px;
+  --container-max: 1860px;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PagePerfomanceReview</title>
+    <meta name="author" content="Сенчукова" />
+    <meta name="description" content="Сборка для ванильного html / css / js без линтера"/>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PagePerfomanceReview" />
+    <meta property="og:image" content="https://annasenchukova.github.io/PagePerfomanceReview/img/cover.jpg"/>
+    <meta property="og:url" content="https://annasenchukova.github.io/PagePerfomanceReview/" />
+    <meta property="og:locale" content="ru_RU" />
+    <!--- <link rel="preload" href="./fonts/#.woff2" as="font" type="font/woff2" crossorigin /> --->
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner container">
+        <a class="header__brand" href="./index.html" aria-label="На главную">
+          <img class="header__logo" src="./img/logo.svg" alt="Логотип"/>
+        </a>
+      </div>
+    </header>
+
+    <main class="page container autoprefixer-test">
+      <h1 class="page__title text">PagePerfomanceReview</h1>
+      <picture class="page__image-wrapper">
+        <source media="(min-width: 700px)" type="image/webp" srcset="./img/image@1x.webp 1x, ./img/image@2x.webp 2x"/>
+        <source media="(min-width: 700px)" type="image/png" srcset="./img/image@1x.png 1x, ./img/image@2x.png 2x"/>
+        <source type="image/webp" srcset="./img/image-mobile@1x.webp 1x, ./img/image-mobile@2x.webp 2x"/>
+        <img class="page__image" src="./img/image-mobile@1x.png" srcset="./img/image-mobile@1x.png 1x, ./img/image-mobile@2x.png 2x" width="244" height="244" alt="Фото для теста" loading="lazy"/>
+      </picture>
+      <div class="page__bg">Изображение в css</div>
+    </main>
+    <script type="module" src="./js/scripts.js"></script>
+  </body>
+</html>

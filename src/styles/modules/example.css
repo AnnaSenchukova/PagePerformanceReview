@@ -1,0 +1,21 @@
+.page {
+    background-color: var(--color-bg);
+}
+
+.page__bg {
+  width: 100%;
+  min-height: 300px;
+
+  background-image: url('../../img/bg@1x.png');
+  background-image: image-set(
+          url('../../img/bg@1x.webp') 1x,
+          url('../../img/bg@2x.webp') 2x,
+          url('../../img/bg@1x.png') 1x,
+          url('../../img/bg@2x.png') 2x
+  );
+}
+
+.autoprefixer-test {
+    appearance: none;
+    user-select: none;
+}
