@@ -30,6 +30,7 @@ function copyStaticAssets() {
     closeBundle() {
       copyDir(path.join(srcDir, 'fonts'), path.join(outDir, 'assets/fonts'));
       copyDir(path.join(srcDir, 'img'), path.join(outDir, 'assets/img'));
+      copyDir(path.join(srcDir, 'video'), path.join(outDir, 'assets/video'));
     },
   };
 }
