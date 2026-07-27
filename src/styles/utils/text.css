@@ -4,112 +4,102 @@
   font-family: var(--font);
 }
 
-.text__display {
+.text--display {
   font-weight: 700;
   color: var(--color-text-dark);
 }
 
-.text__display--heading {
+.text--display-heading,
+.text--display-title {
   font-size: 28px;
   line-height: 1.2;
 }
 
-.text__display--title {
-  font-size: 28px;
-  line-height: 1.2;
-}
-
-.text__display--caption {
+.text--display-caption {
   font-size: 20px;
   line-height: 1.25;
 }
 
-.text__display--paragraph {
+.text--display-paragraph {
   font-size: 16px;
   line-height: 1.25;
 }
 
-.text__button {
+.text--button {
   font-weight: 700;
 }
 
-.text__button--base {
+.text--button-base {
   font-size: 16px;
   line-height: 1.45;
 }
 
-.text__button--large {
+.text--button-large {
   font-size: 18px;
   line-height: 1.25;
 }
 
-.text__button--accent {
-  color: var(--color-text-light)
+.text--button-accent {
+  color: var(--color-text-light);
 }
 
-.text__button--base {
+.text--button-alternate {
   color: var(--color-text-accent);
 }
 
-.text__description {
+.text--description {
   font-weight: 400;
   font-size: 16px;
 
   color: var(--color-text-dark);
 }
 
-.text__description--cover {
+.text--description-cover {
   line-height: 1.3;
 }
 
-.text__description--rules {
+.text--description-rules {
   line-height: 1.35;
 }
 
-.text__description--type {
+.text--description-type {
   line-height: 1.45;
 }
 
-.text__description--webinar {
+.text--description-webinar {
   line-height: 1.4;
 }
 
 
 @media (min-width: 744px) {
 
-  .text__display--heading {
+  .text--display-heading {
     font-size: 36px;
   }
 
-  .text__display--caption {
-    font-size: 20px;
-    line-height: 1.25;
-  }
-
-  .text__button {
+  .text--button-large {
     font-size: 18px;
     line-height: 1.25;
   }
 
-  .text__description--cover {
-    line-height: 1.3;
+  .text--description-cover {
+    line-height: 1.45;
   }
 
 }
 
 @media (min-width: 1280px) {
 
-  .text__display--heading {
+  .text--display-heading {
     font-size: 44px;
     line-height: 1.1;
   }
 
-  .text__display--title {
+  .text--display-title {
     font-size: 36px;
   }
 
-  .text__display--paragraph,
-  .text__description--cover {
+  .text--display-paragraph {
     line-height: 1.45;
   }
 
@@ -117,36 +107,36 @@
 
 @media (min-width: 1920px) {
 
-  .text__display--heading {
+  .text--display-heading {
     font-size: 72px;
   }
 
-  .text__display--title {
+  .text--display-title {
     font-size: 52px;
   }
 
-  .text__display--caption {
+  .text--display-caption {
     font-size: 28px;
     line-height: 1.2;
   }
 
-  .text__display--paragraph,
-  .text__button--base {
+  .text--display-paragraph,
+  .text--button-base {
     font-size: 18px;
     line-height: 1.25;
   }
 
-  .text__description {
+  .text--description {
     font-size: 20px;
   }
 
-  .text__description--cover,
-  .text__description--type,
-  .text__description--webinar {
+  .text--description-cover,
+  .text--description-type,
+  .text--description-webinar {
     line-height: 1.25;
   }
 
-  .text__description--rules {
+  .text--description-rules {
     font-size: 16px;
     line-height: 1.45;
   }

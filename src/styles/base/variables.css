@@ -94,6 +94,7 @@
   --space-inset-l:    var(--size-30);
 
   /* Container */
+  --conntainer-min: 300px;
   --container-max: 1720px;
   --container-space-inset: var(--size-24) var(--size-16);
 
