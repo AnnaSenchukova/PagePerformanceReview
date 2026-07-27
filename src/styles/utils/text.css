@@ -1,8 +1,143 @@
 .text {
   margin: 0;
 
+  font-family: var(--font);
+}
 
-  font-weight: 400;
-  font-variant-numeric: lining-nums;
+.text--display {
+  font-weight: 700;
   color: var(--color-text-dark);
+}
+
+.text--display-heading,
+.text--display-title {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.text--display-caption {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.text--display-paragraph {
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.text--button {
+  font-weight: 700;
+}
+
+.text--button-base {
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.text--button-large {
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.text--button-accent {
+  color: var(--color-text-light);
+}
+
+.text--button-alternate {
+  color: var(--color-text-accent);
+}
+
+.text--description {
+  font-weight: 400;
+  font-size: 16px;
+
+  color: var(--color-text-dark);
+}
+
+.text--description-cover {
+  line-height: 1.3;
+}
+
+.text--description-rules {
+  line-height: 1.35;
+}
+
+.text--description-type {
+  line-height: 1.45;
+}
+
+.text--description-webinar {
+  line-height: 1.4;
+}
+
+
+@media (min-width: 744px) {
+
+  .text--display-heading {
+    font-size: 36px;
+  }
+
+  .text--button-large {
+    font-size: 18px;
+    line-height: 1.25;
+  }
+
+  .text--description-cover {
+    line-height: 1.45;
+  }
+
+}
+
+@media (min-width: 1280px) {
+
+  .text--display-heading {
+    font-size: 44px;
+    line-height: 1.1;
+  }
+
+  .text--display-title {
+    font-size: 36px;
+  }
+
+  .text--display-paragraph {
+    line-height: 1.45;
+  }
+
+}
+
+@media (min-width: 1920px) {
+
+  .text--display-heading {
+    font-size: 72px;
+  }
+
+  .text--display-title {
+    font-size: 52px;
+  }
+
+  .text--display-caption {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .text--display-paragraph,
+  .text--button-base {
+    font-size: 18px;
+    line-height: 1.25;
+  }
+
+  .text--description {
+    font-size: 20px;
+  }
+
+  .text--description-cover,
+  .text--description-type,
+  .text--description-webinar {
+    line-height: 1.25;
+  }
+
+  .text--description-rules {
+    font-size: 16px;
+    line-height: 1.45;
+  }
 }
