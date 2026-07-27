@@ -1,38 +1,167 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PagePerfomanceReview</title>
-    <meta name="author" content="Сенчукова" />
-    <meta name="description" content="Сборка для ванильного html / css / js без линтера"/>
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="PagePerfomanceReview" />
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Регулярная оценка корпоративных компетенций</title>
+    <meta name="author" content="Сенчукова"/>
+    <meta name="description" content="Регулярная оценка корпоративных компетенций"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="Регулярная оценка корпоративных компетенций"/>
     <meta property="og:image" content="https://annasenchukova.github.io/PagePerfomanceReview/img/cover.jpg"/>
-    <meta property="og:url" content="https://annasenchukova.github.io/PagePerfomanceReview/" />
-    <meta property="og:locale" content="ru_RU" />
-    <!--- <link rel="preload" href="./fonts/#.woff2" as="font" type="font/woff2" crossorigin /> --->
-    <link rel="stylesheet" href="./styles/styles.css" />
-  </head>
-  <body>
-    <header class="header">
-      <div class="header__inner container">
-        <a class="header__brand" href="./index.html" aria-label="На главную">
-          <img class="header__logo" src="./img/logo.svg" alt="Логотип"/>
-        </a>
-      </div>
-    </header>
+    <meta property="og:url" content="https://annasenchukova.github.io/PagePerfomanceReview/"/>
+    <meta property="og:locale" content="ru_RU"/>
+    <link rel="preload" href="./fonts/CenturyGothic-Bold.woff2" as="font" type="font/woff2" crossorigin/>
+    <link rel="preload" href="./fonts/CenturyGothic.woff2" as="font" type="font/woff2" crossorigin/>
+    <link rel="stylesheet" href="./styles/styles.css"/>
+</head>
+<body class="page">
+<main class="page__content container">
+    <section class="cover">
+        <header class="cover__intro">
+            <h1 class="text text--display text--display-heading cover__heading">Регулярная оценка корпоративных
+                компетенций</h1>
+            <p class="text text--description text--description-cover cover__description">Развитие корпоративных
+                компетенций для повышения результативности действий</p>
+            <div class="cover__cta">
+                <a class="text text--button text--button-base text--button-accent button button__accent" href="#">
+                  Пройти оценку
+                </a>
+                <a class="text text--button text--button-base text--button-alternate button button__base" href="#">
+                  Схема процесса оценки
+                </a>
+            </div>
+        </header>
 
-    <main class="page container autoprefixer-test">
-      <h1 class="page__title text">PagePerfomanceReview</h1>
-      <!--<picture class="page__image-wrapper">
-        <source media="(min-width: 700px)" type="image/webp" srcset="./img/image@1x.webp 1x, ./img/image@2x.webp 2x"/>
-        <source media="(min-width: 700px)" type="image/png" srcset="./img/image@1x.png 1x, ./img/image@2x.png 2x"/>
-        <source type="image/webp" srcset="./img/image-mobile@1x.webp 1x, ./img/image-mobile@2x.webp 2x"/>
-        <img class="page__image" src="./img/image-mobile@1x.png" srcset="./img/image-mobile@1x.png 1x, ./img/image-mobile@2x.png 2x" width="244" height="244" alt="Фото для теста" loading="lazy"/>
-      </picture>-->
-      <div class="page__bg">Изображение в css</div>
-    </main>
-    <script type="module" src="./js/scripts.js"></script>
-  </body>
+        <section>
+            <h2 class="visually-hidden">Процесс оценки</h2>
+            <ul class="cover__process process">
+                <li class="process__item">
+                    <p class="text text--description text--description-process">Участвуют сотрудники, которые отработали от 1 рабочего дня в отчетном квартале</p>
+                </li>
+                <li class="process__item">
+                    <p class="text text--description text--description-process">Руководитель оценивает прямых подчиненных по конкретным действиям при решении задач</p>
+                </li>
+                <li class="process__item">
+                    <p class="text text--description text--description-process">При оценке руководитель учитывает самооценку сотрудника и дает обратную связь</p>
+                </li>
+                <li class="process__item">
+                    <p class="text text--description text--description-process">Сотрудник видит результаты своей оценки</p>
+                </li>
+            </ul>
+        </section>
+
+    </section>
+
+    <nav class="page__nav nav">
+        <h2 class="visually-hidden">Для подробного ознакомления с информацией о Регулярной оценке корпоративных компетенций, посетите разделы:</h2>
+        <ul class="nav__list">
+            <li class="nav__item">
+                <a class="text text--display text--display-paragraph" href="#self">Самооценка</a>
+            </li>
+            <li class="nav__item">
+                <a class="text text--display text--display-paragraph" href="#competencies">Корпоративные компетенции</a>
+            </li>
+            <li class="nav__item">
+                <a class="text text--display text--display-paragraph" href="#materials">Полезные материалы</a>
+            </li>
+            <li class="nav__item">
+                <a class="text text--display text--display-paragraph" href="#faq">Вопросы/ответы</a>
+            </li>
+            <li class="nav__item">
+                <a class="text text--display text--display-paragraph" href="#contacts">Контакты</a>
+            </li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2 class="visually-hidden">Типы оценки компетенций</h2>
+        <ul class="review__list">
+            <li class="review__item">
+                <article class="review__article">
+                    <div class="review__wrapper">
+                        <h3 class="text text--display text--display-caption review__caption">Индивидуальная оценка</h3>
+                        <p class="text text--description text--description-type review__description">Оценка корпоративных компетенций перед назначением на должность, по отдельным проектам</p>
+                    </div>
+                    <a href="#" class="text text--button text--button-large text--button-accent review__button">Пройти оценку</a>
+                </article>
+            </li>
+            <li class="review__item review__item--disabled">
+                <article class="review__article">
+                    <div class="review__wrapper">
+                        <h3 class="text text--display text--display-caption review__caption">Оценка 360°</h3>
+                        <p class="text text--description text--description-type review__description">Комплексная обратная связь от ключевых лиц рабочего окружения по эффективности взаимодействия</p>
+                    </div>
+                    <a href="#" class="text text--button text--button-large text--button-accent review__button">В разработке</a>
+                </article>
+            </li>
+        </ul>
+    </section>
+
+    <article class="webinar">
+        <div class="webinar__wrapper">
+            <h2 class="text text--display text--display-title webinar__title">Вебинар для руководителей по регулярной оценке</h2>
+            <p class="text text--description text--description-webinar webinar__description">Вебинар для руководителей по регулярной оценке</p>
+        </div>
+
+        <div class="webinar__wrapper">
+          <picture class="webinar__preview">
+            <source
+                    media="(min-width: 744px)"
+                    type="image/webp"
+                    srcset="./img/webinar-video-preview@1x.webp 1x, ./img/webinar-video-preview@2x.webp 2x"/>
+            <source
+                    media="(min-width: 744px)"
+                    type="image/jpeg"
+                    srcset="./img/webinar-video-preview@1x.jpg 1x, ./img/webinar-video-preview@2x.jpg 2x"/>
+            <source
+                    type="image/webp"
+                    srcset="./img/webinar-video-preview-mobile@1x.webp 1x, ./img/webinar-video-preview-mobile@2x.webp 2x"/>
+            <img
+                    class="webinar__preview-image"
+                    src="./img/webinar-video-preview-mobile@1x.jpg"
+                    srcset="./img/webinar-video-preview-mobile@1x.jpg 1x, ./img/webinar-video-preview-mobile@2x.jpg 2x"
+                    alt="Обложка видео-вебинара для руководителей по регулярной оценке"
+                    loading="lazy"/>
+          </picture>
+
+          <button class="webinar__controls" type="button">
+                <span>Воспроизвести видео</span>
+                <svg class="video__control-image" width="82" height="82" viewBox="0 0 82 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M82 41C82 63.6437 63.6437 82 41 82C18.3563 82 0 63.6437 0 41C0 18.3563 18.3563 0 41 0C63.6437 0 82 18.3563 82 41Z"
+                          fill="white"/>
+                    <path d="M56.2921 41C57.8679 41.8074 57.8679 43.8257 56.2921 44.6331L35.0194 55.5324C33.4436 56.3397 31.4739 55.3306 31.4739 53.7158L31.4739 31.9172C31.4739 30.3025 33.4436 29.2933 35.0194 30.1007L56.2921 41Z"
+                          fill="black"/>
+                </svg>
+            </button>
+        </div>
+    </article>
+
+
+</main>
+
+<section class="modal" id="modal">
+    <button class="modal__close" type="button">
+        Закрыть
+    </button>
+    <div class="modal__content video">
+        <video id="video__screen" src="./video/test-webinar.mp4" poster="./img/webinar-video-preview-mobile@2x.webp" controls preload="metadata">
+            <p class="text text--display text--display-caption">Ваш браузер не поддерживает воспроизведение видео.</p>
+            <a class="text text--button text--button-base text--button-alternate" href="video/test-webinar.mp4" download>
+              Скачать видео
+            </a>
+        </video>
+        <button class="video__control" type="button">
+            <span>Воспроизвести видео</span>
+            <svg class="video__control-image" width="82" height="82" viewBox="0 0 82 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M82 41C82 63.6437 63.6437 82 41 82C18.3563 82 0 63.6437 0 41C0 18.3563 18.3563 0 41 0C63.6437 0 82 18.3563 82 41Z"
+                      fill="white"/>
+                <path d="M56.2921 41C57.8679 41.8074 57.8679 43.8257 56.2921 44.6331L35.0194 55.5324C33.4436 56.3397 31.4739 55.3306 31.4739 53.7158L31.4739 31.9172C31.4739 30.3025 33.4436 29.2933 35.0194 30.1007L56.2921 41Z"
+                      fill="black"/>
+            </svg>
+        </button>
+    </div>
+</section>
+<script type="module" src="./js/scripts.js"></script>
+</body>
 </html>
