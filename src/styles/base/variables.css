@@ -1,14 +1,132 @@
 :root {
-  /* Color */
-  --color-bg: red;
-
-  --color-text-dark: #000000;
-
   /* Typography */
-  --font: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
-    sans-serif;
+  --font: 'Century Gothic', 'Helvetica', 'Arial', sans-serif;
+
+  /* Color Primitive */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  --color-gray-neutral-lightest: #F7F9FF;
+  --color-gray-neutral-light: #EFF2F7;
+  --color-gray-neutral-medium: #E3E8F0;
+  --color-gray-steel-light: #C3D2EA;
+  --color-gray-steel-medium: #C1C9D4;
+  --color-gray-steel-dark: #9FB1D0;
+
+  --color-accent-primary-dark: #C7151E;
+  --color-accent-primary-medium: #E0797C;
+  --color-accent-primary-light: #FCF1F1;
+  --color-accent-secondary: #DCEAFD;
+
+  --color-dark-graphite: #2C2C7A;
+  --color-dark: #1C1C1C;
+
+
+  /* Color Functional */
+  --color-page-bg: var(--color-gray-neutral-lightest);
+  --color-page-block-bg: var(--color-white);
+  --color-page-border: var(--color-gray-steel-medium);
+
+  --color-cover-bg-mobile: var(--color-accent-secondary);
+
+  --color-text-light: var(--color-white);
+  --color-text-dark: var(--color-dark);
+  --color-text-accent: var(--color-accent-primary-dark);
+
+  --color-button-accent-bg: var(--color-accent-primary-dark);
+  --color-button-accent-bg-hover: var(--color-accent-primary-light);
+  --color-button-accent-border-hover: var(--color-accent-primary-medium);
+
+  --color-button-base-bg: var(--color-gray-neutral-lightest);
+  --color-button-base-bg-hover: var(--color-white);
+  --color-button-base-border-hover: var(--color-accent-primary-dark);
+
+  --color-tab-paragraph-bg: var(--color-gray-steel-dark);
+  --color-tab-paragraph-bg-hover: var(--color-white);
+  --color-tab-paragraph-border: var(--color-gray-steel-dark);
+  --color-tab-paragraph-border-hover: var(--color-gray-steel-light);
+
+  --color-control-play-bg-hover: var(--color-accent-primary-dark);
+  --color-control-play-bg-default: var(--color-white);
+  --color-control-play-arrow-hover: var(--color-white);
+  --color-control-play-arrow-default: var(--color-black);
+
+  --opacity-disabled: 0.3;
+
+  /* Shadow */
+  --shadow: 0 4px 20px 2px rgba(0, 0, 0, 0.08);
+  --shadow-tab-paragraph: 0 4px 4px 0 rgba(44, 44, 122, 0.08);
+
+  /* Radius */
+  --radius-s: 8px;
+  --radius-m: 10px;
+  --radius-l: 12px;
+  --radius-xl: 16px;
+  --radius-round: 50%;
+
+  /* Size Primitives */
+  --size-4: 4px;
+  --size-8: 8px;
+  --size-10: 10px;
+  --size-12: 12px;
+  --size-16: 16px;
+  --size-20: 20px;
+  --size-22: 22px;
+  --size-24: 24px;
+  --size-30: 30px;
+  --size-32: 32px;
+  --size-50: 50px;
+  --size-52: 52px;
+  --size-58: 58px;
+  --size-68: 68px;
+  --size-80: 80px;
+  --size-100: 100px;
+  --size-120: 120px;
+
+  /* Space */
+  --space-xs:  var(--size-8);
+  --space-s:   var(--size-10);
+  --space-m:   var(--size-16);
+  --space-l:   var(--size-20);
+  --space-xl:  var(--size-24);
+  --space-xxl: var(--size-32);
+
+  --space-inset-l:    var(--size-30);
 
   /* Container */
-  --container-space: 16px;
-  --container-max: 1860px;
+  --container-max: 1720px;
+  --container-space-inset: var(--size-24) var(--size-16);
+
+  /* Section */
+  --section-gap: var(--size-52);
+  --section-space-inset: var(--size-16);
+
+  --item-space-inset: var(--size-16);
+
+  /* Parameters */
+  --button-height: var(--size-52);
+  --paragraph-height: var(--size-52);
 }
+
+
+@media (min-width: 1280px) {
+  :root {
+    --container-space-inset: var(--size-52) var(--size-50);
+
+    --section-gap: var(--size-80);
+    --section-space-inset: var(--size-20);
+
+    --item-space-inset: 20px;
+  }
+}
+
+@media (min-width: 1920px) {
+  :root {
+    --container-space-inset: var(--size-52) var(--size-100);
+
+    --section-gap: var(--size-120);
+    --section-space-inset: var(--size-30);
+  }
+}
+
+
