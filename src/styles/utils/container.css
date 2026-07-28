@@ -1,7 +1,8 @@
 .container {
   width: 100%;
+  min-width: var(--container-min);
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 0 var(--container-space);
+  padding: var(--container-space-inset);
   overflow: visible;
 }
