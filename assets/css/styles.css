@@ -552,9 +552,16 @@ a {
   --nav-height: var(--size-52);
 }
 
+@media (min-width: 744px) {
+  :root {
+    --container-max: 1092px;
+  }
+}
+
 
 @media (min-width: 1280px) {
   :root {
+    --container-max: 1920px;
     --container-space-inset: var(--size-52) var(--size-50);
 
     --section-gap: var(--size-80);
