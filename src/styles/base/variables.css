@@ -23,39 +23,55 @@
 
 
   /* Color Functional */
-  --color-page-bg: var(--color-gray-neutral-lightest);
+  --color-page-bg: var(--color-gray-neutral-light);
   --color-page-block-bg: var(--color-white);
-  --color-page-border: var(--color-gray-steel-medium);
+  --color-item-bg: var(--color-white);
+  --color-item-border: var(--color-gray-steel-medium);
 
   --color-cover-bg-mobile: var(--color-accent-secondary);
 
   --color-text-light: var(--color-white);
   --color-text-dark: var(--color-dark);
   --color-text-accent: var(--color-accent-primary-dark);
+  --color-text-light-fade: rgba(255, 255, 255,0.3);
 
   --color-button-accent-bg: var(--color-accent-primary-dark);
   --color-button-accent-bg-hover: var(--color-accent-primary-light);
+  --color-button-accent-border: var(--color-accent-primary-dark);
   --color-button-accent-border-hover: var(--color-accent-primary-medium);
 
-  --color-button-base-bg: var(--color-gray-neutral-lightest);
+  --color-button-base-bg: var(--color-gray-neutral-light);
   --color-button-base-bg-hover: var(--color-white);
+  --color-button-base-border: var(--color-gray-neutral-lightest);
   --color-button-base-border-hover: var(--color-accent-primary-dark);
 
-  --color-tab-paragraph-bg: var(--color-gray-steel-dark);
-  --color-tab-paragraph-bg-hover: var(--color-white);
-  --color-tab-paragraph-border: var(--color-gray-steel-dark);
-  --color-tab-paragraph-border-hover: var(--color-gray-steel-light);
+  --color-nav-bg: var(--color-gray-neutral-lightest);
+  --color-nav-bg-hover: var(--color-white);
+  --color-nav-border: var(--color-gray-steel-dark);
+  --color-nav-border-hover: var(--color-gray-steel-light);
+
+  --color-dot-bg: var(--color-gray-neutral-medium);
+  --color-dot-bg-active: var(--color-accent-primary-dark);
 
   --color-control-play-bg-hover: var(--color-accent-primary-dark);
   --color-control-play-bg-default: var(--color-white);
   --color-control-play-arrow-hover: var(--color-white);
   --color-control-play-arrow-default: var(--color-black);
 
-  --opacity-disabled: 0.3;
+  --color-icon-bg: var(--color-accent-primary-dark);
+
+  --color-control-close-bg: var(--color-accent-primary-dark);
+  --color-control-close-bg-hover: var(--color-accent-primary-light);
+  --color-control-close-line: var(--color-white);
+  --color-control-close-line-hover: var(--color-accent-primary-dark);
+
+  --opacity-disabled: 30%;
 
   /* Shadow */
-  --shadow: 0 4px 20px 2px rgba(0, 0, 0, 0.08);
-  --shadow-tab-paragraph: 0 4px 4px 0 rgba(44, 44, 122, 0.08);
+  --shadow-item: 0 4px 20px 2px rgba(0, 0, 0, 0.08);
+  --shadow-nav: 0 4px 4px 0 rgba(44, 44, 122, 0.08);
+
+  --overlay-modal: rgba(0, 0, 0, 0.8);
 
   /* Radius */
   --radius-s: 8px;
@@ -91,11 +107,11 @@
   --space-xl:  var(--size-24);
   --space-xxl: var(--size-32);
 
-  --space-inset-l:    var(--size-30);
+  --space-inset-l: var(--size-30);
 
   /* Container */
-  --conntainer-min: 300px;
-  --container-max: 1720px;
+  --container-min: 300px;
+  --container-max: 1920px;
   --container-space-inset: var(--size-24) var(--size-16);
 
   /* Section */
@@ -106,7 +122,7 @@
 
   /* Parameters */
   --button-height: var(--size-52);
-  --paragraph-height: var(--size-52);
+  --nav-height: var(--size-52);
 }
 
 

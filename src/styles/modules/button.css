@@ -1,0 +1,46 @@
+/* ============================================
+   Button
+   ============================================ */
+
+.button {
+    position: relative;
+    z-index: 5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: var(--button-height);
+    padding: 0 var(--space-xl);
+
+    border-radius: var(--radius-s);
+
+    cursor: pointer;
+
+    transition: background-color 0.25s ease,  border-color 0.25s ease,  color 0.25s ease;
+}
+
+.button--accent {
+    border: 1px solid var(--color-button-accent-border);
+    background-color: var(--color-button-accent-bg);
+}
+
+.button--alternate {
+    border: 1px solid var(--color-button-base-border);
+    background-color: var(--color-button-base-bg);
+}
+
+.button--accent:hover {
+    border: 1px solid var(--color-button-accent-border-hover);
+    background-color: var(--color-button-accent-bg-hover);
+}
+
+.button--accent:hover.text--button-accent {
+    color: var(--color-text-accent);
+}
+
+.button--alternate:hover {
+    border: 1px solid var(--color-button-base-border-hover);
+    background-color: var(--color-button-base-bg-hover);
+}
+
+

@@ -1,3 +1,4 @@
-import { greet } from './modules/example.js';
+import './modules/slider.js';
+import './modules/webinar-modal.js';
 
-console.log(greet('Vanilla Vite PostCSS Starter'));
+

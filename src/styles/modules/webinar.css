@@ -1,0 +1,119 @@
+/* ============================================
+   Webinar
+   ============================================ */
+
+.webinar {
+    display: flex;
+    flex-direction: column;
+    padding: var(--section-space-inset);
+
+    background-color: var(--color-page-block-bg);
+    border-radius: var(--radius-m);
+}
+
+.webinar__wrapper--media {
+    order: -1;
+    display: grid;
+    grid-template-areas: "stack";
+    place-items: center;
+    margin-bottom: var(--space-xl);
+
+    overflow: hidden;
+    border-radius: var(--radius-s);
+}
+
+.webinar__wrapper--media .webinar__preview,
+.webinar__wrapper--media .webinar__controls {
+    grid-area: stack;
+}
+
+.webinar__preview {
+    display: block;
+    width: 100%;
+
+    border-radius: var(--radius-m);
+}
+
+.webinar__preview-image {
+    width: 100%;
+}
+
+.webinar__controls {
+    z-index: 1;
+
+    padding: var(--space-xxl);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.webinar__controls svg {
+    display: block;
+    width: var(--size-58);
+    height: var(--size-58);
+    transition: transform 0.3s ease;
+}
+
+.webinar__controls-circle {
+    fill: var(--color-control-play-bg-default);
+    transition: fill 0.3s ease;
+}
+.webinar__controls-arrow {
+    fill: var(--color-control-play-arrow-default);
+    transition: fill 0.3s ease;
+}
+
+.webinar__controls:hover .webinar__controls-circle {
+    fill: var(--color-control-play-bg-hover);
+}
+.webinar__controls:hover .webinar__controls-arrow {
+    fill: var(--color-control-play-arrow-hover)
+}
+
+.webinar__title {
+    margin-bottom: var(--space-s);
+}
+
+@media (min-width: 744px) {
+    .webinar__title {
+        margin-bottom: var(--space-m);
+    }
+}
+
+@media (min-width: 1280px) {
+    .webinar {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: var(--space-l);
+    }
+
+    .webinar__wrapper {
+        flex: 1 1 0;
+    }
+
+    .webinar__wrapper--text {
+        max-width: 560px;
+    }
+
+    .webinar__wrapper--media {
+        order: 0;
+        margin-bottom: 0;
+    }
+}
+
+@media (min-width: 1920px) {
+    .webinar {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: var(--space-xxl);
+    }
+
+    .webinar__wrapper--text {
+        max-width: 814px;
+    }
+
+    .webinar__controls svg {
+        width: var(--size-80);
+        height: var(--size-80);
+    }
+}

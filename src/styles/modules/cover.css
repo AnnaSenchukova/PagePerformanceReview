@@ -1,0 +1,196 @@
+/* ============================================
+   Cover
+   ============================================ */
+
+.cover {
+    position: relative;
+
+    padding: var(--section-space-inset);
+    padding-top: 185px;
+    border-radius: var(--radius-m);
+
+    background-color: var(--color-page-block-bg);
+}
+
+.cover::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: block;
+    width: 100%;
+    height: 185px;
+
+    background-color: var(--color-cover-bg-mobile);
+    background-image: url('../../img/cover-mobile@1x.png');
+    background-image: image-set(
+            url('../../img/cover-mobile@1x.webp') 1x,
+            url('../../img/cover-mobile@2x.webp') 2x,
+            url('../../img/cover-mobile@1x.png') 1x,
+            url('../../img/cover-mobile@2x.png') 2x
+    );
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: 50% 100%;
+    border-radius: var(--radius-m);
+}
+
+.cover__intro {
+    position: relative;
+    z-index: 2;
+}
+
+.cover__heading {
+    margin-top: var(--space-m);
+    margin-bottom: var(--space-xs);
+}
+
+.cover__description {
+    margin-bottom: var(--space-xxl);
+}
+
+.cover__cta {
+    margin-bottom: var(--space-xl);
+}
+
+.cover__cta-button {
+    width: 100%;
+}
+
+.cover__cta-button {
+    margin-bottom: var(--space-m);
+}
+
+.cover__cta-button:last-child {
+    margin-bottom: 0;
+}
+
+
+@media (min-width: 744px) {
+    .cover {
+        padding: 0;
+
+        background-color: transparent;
+        overflow: hidden;
+    }
+
+
+    .cover::before {
+        left: auto;
+        right: -20px;
+        transform: none;
+
+        height: 315px;
+
+        background-image: url('../../img/cover@1x.png');
+        background-image: image-set(
+                url('../../img/cover@1x.webp') 1x,
+                url('../../img/cover@2x.webp') 2x,
+                url('../../img/cover@1x.png') 1x,
+                url('../../img/cover@2x.png') 2x
+        );
+        background-color: transparent;
+        background-position: 100% 100%;
+    }
+
+    .cover::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+
+        width: 100%;
+        height: 315px;
+
+        background-color: var(--color-page-block-bg);
+        border-radius: var(--radius-l);
+    }
+
+    .cover__intro {
+        min-height: 315px;
+        margin-bottom: var(--space-m);
+        padding: var(--section-space-inset);
+        padding-bottom: 0;
+    }
+
+    .cover__wrapper-text {
+        width: min-content;
+    }
+
+    .cover__heading {
+        margin-top: 0;
+        margin-bottom: var(--space-m);
+    }
+
+    .cover__description {
+        margin-bottom: var(--space-xl);
+    }
+
+    .cover__cta {
+        position: relative;
+        z-index: 5;
+        display: flex;
+        flex-wrap: nowrap;
+        gap: var(--space-m);
+        margin-bottom: 0;
+    }
+
+    .cover__cta-button {
+        width: max-content;
+        margin-bottom: 0;
+    }
+}
+
+
+@media (min-width: 1280px) {
+    .cover {
+        padding: var(--section-space-inset);
+
+        border-radius: var(--radius-m);
+        background-color: var(--color-page-block-bg);
+    }
+
+    .cover::after {
+        display: none;
+    }
+
+    .cover::before {
+        right: var(--space-xl);
+        height: 100%;
+
+        background-image: url('../../img/cover@1x.png');
+        background-image: image-set(
+                url('../../img/cover@1x.webp') 1x,
+                url('../../img/cover@2x.webp') 2x,
+                url('../../img/cover@1x.png') 1x,
+                url('../../img/cover@2x.png') 2x
+        );
+    }
+
+    .cover__intro {
+        min-height: 0;
+        margin-bottom: 0;
+        padding: 0;
+    }
+
+    .cover__cta {
+        margin-bottom: 47px;
+    }
+}
+
+@media (min-width: 1920px) {
+    .cover::before {
+        right: var(--space-xxl);
+    }
+
+    .cover__description {
+        margin-bottom: var(--size-50);
+    }
+
+    .cover__cta {
+        margin-bottom: 82px;
+    }
+}

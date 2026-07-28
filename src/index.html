@@ -17,36 +17,53 @@
 </head>
 <body class="page">
 <main class="page__content container">
-    <section class="cover">
+    <section class="page__wrapper cover">
         <header class="cover__intro">
-            <h1 class="text text--display text--display-heading cover__heading">Регулярная оценка корпоративных
-                компетенций</h1>
-            <p class="text text--description text--description-cover cover__description">Развитие корпоративных
-                компетенций для повышения результативности действий</p>
+            <div class="cover__wrapper-text">
+                <h1 class="text text--display text--display-heading cover__heading">Регулярная&nbsp;оценка корпоративных
+                    компетенций</h1>
+                <p class="text text--description text--description-cover cover__description">Развитие корпоративных
+                    компетенций для повышения результативности действий</p>
+            </div>
             <div class="cover__cta">
-                <a class="text text--button text--button-base text--button-accent button button__accent" href="#">
+                <a class="text text--button text--button-base text--button-accent button button--accent cover__cta-button" href="#">
                   Пройти оценку
                 </a>
-                <a class="text text--button text--button-base text--button-alternate button button__base" href="#">
+                <a class="text text--button text--button-base text--button-alternate button button--alternate cover__cta-button" href="#">
                   Схема процесса оценки
                 </a>
             </div>
         </header>
 
-        <section>
+        <section class="cover__process process">
             <h2 class="visually-hidden">Процесс оценки</h2>
-            <ul class="cover__process process">
+            <ul class="cover__process process__list">
                 <li class="process__item">
-                    <p class="text text--description text--description-process">Участвуют сотрудники, которые отработали от 1 рабочего дня в отчетном квартале</p>
+                    <p class="text text--description text--description-process process__description">Участвуют сотрудники, которые отработали от 1&nbsp;рабочего дня в отчетном квартале</p>
                 </li>
                 <li class="process__item">
-                    <p class="text text--description text--description-process">Руководитель оценивает прямых подчиненных по конкретным действиям при решении задач</p>
+                    <p class="text text--description text--description-process process__description">Руководитель оценивает прямых подчиненных по конкретным действиям при решении задач</p>
                 </li>
                 <li class="process__item">
-                    <p class="text text--description text--description-process">При оценке руководитель учитывает самооценку сотрудника и дает обратную связь</p>
+                    <p class="text text--description text--description-process process__description">При оценке руководитель учитывает самооценку сотрудника и дает обратную связь</p>
                 </li>
                 <li class="process__item">
-                    <p class="text text--description text--description-process">Сотрудник видит результаты своей оценки</p>
+                    <p class="text text--description text--description-process process__description">Сотрудник видит результаты <br> своей оценки</p>
+                </li>
+            </ul>
+
+            <ul class="process__dots">
+                <li class="process__dots__item">
+                    <button class="text text--none process__dot process__dot--active">Слайд 1</button>
+                </li>
+                <li class="process__dots__item">
+                    <button class="text text--none process__dot">Слайд 2</button>
+                </li>
+                <li class="process__dots__item">
+                    <button class="text text--none process__dot">Слайд 3</button>
+                </li>
+                <li class="process__dots__item">
+                    <button class="text text--none process__dot">Слайд 4</button>
                 </li>
             </ul>
         </section>
@@ -74,92 +91,77 @@
         </ul>
     </nav>
 
-    <section>
+    <section class="review">
         <h2 class="visually-hidden">Типы оценки компетенций</h2>
         <ul class="review__list">
-            <li class="review__item">
-                <article class="review__article">
+            <li class="review__item review__item--individual">
+                <article class="review__article review__article--individual">
                     <div class="review__wrapper">
                         <h3 class="text text--display text--display-caption review__caption">Индивидуальная оценка</h3>
                         <p class="text text--description text--description-type review__description">Оценка корпоративных компетенций перед назначением на должность, по отдельным проектам</p>
                     </div>
-                    <a href="#" class="text text--button text--button-large text--button-accent review__button">Пройти оценку</a>
+                    <a href="#" class="text text--button text--button-large text--button-accent button button--accent review__button">Пройти оценку</a>
                 </article>
             </li>
-            <li class="review__item review__item--disabled">
-                <article class="review__article">
+            <li class="review__item review__item--disabled review__item--360">
+                <article class="review__article review__article--360 review__article--disabled">
                     <div class="review__wrapper">
                         <h3 class="text text--display text--display-caption review__caption">Оценка 360°</h3>
                         <p class="text text--description text--description-type review__description">Комплексная обратная связь от ключевых лиц рабочего окружения по эффективности взаимодействия</p>
                     </div>
-                    <a href="#" class="text text--button text--button-large text--button-accent review__button">В разработке</a>
+                    <a href="#" class="text text--button text--button-large text--button-accent text--button-disabled button button--accent review__button">В разработке</a>
                 </article>
             </li>
         </ul>
     </section>
 
-    <article class="webinar">
-        <div class="webinar__wrapper">
+    <article class="page__wrapper webinar">
+        <div class="webinar__wrapper webinar__wrapper--text">
             <h2 class="text text--display text--display-title webinar__title">Вебинар для руководителей по регулярной оценке</h2>
-            <p class="text text--description text--description-webinar webinar__description">Вебинар для руководителей по регулярной оценке</p>
+            <p class="text text--description text--description-webinar webinar__description">Вебинар поможет разобраться в этапах оценки, критериях и подходе к обратной связи</p>
         </div>
 
-        <div class="webinar__wrapper">
+        <div class="webinar__wrapper webinar__wrapper--media">
           <picture class="webinar__preview">
-            <source
-                    media="(min-width: 744px)"
-                    type="image/webp"
-                    srcset="./img/webinar-video-preview@1x.webp 1x, ./img/webinar-video-preview@2x.webp 2x"/>
-            <source
-                    media="(min-width: 744px)"
-                    type="image/jpeg"
-                    srcset="./img/webinar-video-preview@1x.jpg 1x, ./img/webinar-video-preview@2x.jpg 2x"/>
-            <source
-                    type="image/webp"
-                    srcset="./img/webinar-video-preview-mobile@1x.webp 1x, ./img/webinar-video-preview-mobile@2x.webp 2x"/>
-            <img
-                    class="webinar__preview-image"
-                    src="./img/webinar-video-preview-mobile@1x.jpg"
-                    srcset="./img/webinar-video-preview-mobile@1x.jpg 1x, ./img/webinar-video-preview-mobile@2x.jpg 2x"
-                    alt="Обложка видео-вебинара для руководителей по регулярной оценке"
-                    loading="lazy"/>
+            <source media="(min-width: 744px)" type="image/webp" srcset="./img/webinar-video-preview@1x.webp 1x, ./img/webinar-video-preview@2x.webp 2x"/>
+            <source media="(min-width: 744px)" type="image/jpeg" srcset="./img/webinar-video-preview@1x.jpg 1x, ./img/webinar-video-preview@2x.jpg 2x"/>
+            <source type="image/webp" srcset="./img/webinar-video-preview-mobile@1x.webp 1x, ./img/webinar-video-preview-mobile@2x.webp 2x"/>
+            <img class="webinar__preview-image" src="./img/webinar-video-preview-mobile@1x.jpg" srcset="./img/webinar-video-preview-mobile@1x.jpg 1x, ./img/webinar-video-preview-mobile@2x.jpg 2x" alt="Обложка видео-вебинара для руководителей по регулярной оценке" loading="lazy"/>
           </picture>
 
           <button class="webinar__controls" type="button">
-                <span>Воспроизвести видео</span>
+                <span class="text text--none">Воспроизвести видео</span>
                 <svg class="video__control-image" width="82" height="82" viewBox="0 0 82 82" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M82 41C82 63.6437 63.6437 82 41 82C18.3563 82 0 63.6437 0 41C0 18.3563 18.3563 0 41 0C63.6437 0 82 18.3563 82 41Z"
-                          fill="white"/>
-                    <path d="M56.2921 41C57.8679 41.8074 57.8679 43.8257 56.2921 44.6331L35.0194 55.5324C33.4436 56.3397 31.4739 55.3306 31.4739 53.7158L31.4739 31.9172C31.4739 30.3025 33.4436 29.2933 35.0194 30.1007L56.2921 41Z"
-                          fill="black"/>
+                    <path class="webinar__controls-circle" d="M82 41C82 63.6437 63.6437 82 41 82C18.3563 82 0 63.6437 0 41C0 18.3563 18.3563 0 41 0C63.6437 0 82 18.3563 82 41Z"/>
+                    <path class="webinar__controls-arrow" d="M56.2921 41C57.8679 41.8074 57.8679 43.8257 56.2921 44.6331L35.0194 55.5324C33.4436 56.3397 31.4739 55.3306 31.4739 53.7158L31.4739 31.9172C31.4739 30.3025 33.4436 29.2933 35.0194 30.1007L56.2921 41Z"/>
                 </svg>
             </button>
         </div>
     </article>
-
-
 </main>
 
 <section class="modal" id="modal">
-    <button class="modal__close" type="button">
-        Закрыть
-    </button>
-    <div class="modal__content video">
-        <video id="video__screen" src="./video/test-webinar.mp4" poster="./img/webinar-video-preview-mobile@2x.webp" controls preload="metadata">
-            <p class="text text--display text--display-caption">Ваш браузер не поддерживает воспроизведение видео.</p>
-            <a class="text text--button text--button-base text--button-alternate" href="video/test-webinar.mp4" download>
-              Скачать видео
-            </a>
-        </video>
-        <button class="video__control" type="button">
-            <span>Воспроизвести видео</span>
-            <svg class="video__control-image" width="82" height="82" viewBox="0 0 82 82" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M82 41C82 63.6437 63.6437 82 41 82C18.3563 82 0 63.6437 0 41C0 18.3563 18.3563 0 41 0C63.6437 0 82 18.3563 82 41Z"
-                      fill="white"/>
-                <path d="M56.2921 41C57.8679 41.8074 57.8679 43.8257 56.2921 44.6331L35.0194 55.5324C33.4436 56.3397 31.4739 55.3306 31.4739 53.7158L31.4739 31.9172C31.4739 30.3025 33.4436 29.2933 35.0194 30.1007L56.2921 41Z"
-                      fill="black"/>
-            </svg>
+    <div class="modal__overlay" data-close></div>
+
+    <div class="modal__container">
+        <button class="text text--none modal__close" type="button" data-close>
+            Закрыть
         </button>
+        <div class="modal__content video">
+            <video class="video__screen" id="video__screen" src="./video/test-webinar.mp4" poster="./img/webinar-video-preview-mobile@2x.webp" controls preload="metadata">
+                <p class="text text--display text--display-caption">Ваш браузер не поддерживает воспроизведение видео.</p>
+                <a class="text text--button text--button-base text--button-alternate button button--alternate" href="video/test-webinar.mp4" download>
+                  Скачать видео
+                </a>
+            </video>
+            <button class="video__control" type="button">
+                <span class="text text--none">Воспроизвести видео</span>
+                <svg class="video__control-image" width="82" height="82" viewBox="0 0 82 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="video__control-circle" d="M82 41C82 63.6437 63.6437 82 41 82C18.3563 82 0 63.6437 0 41C0 18.3563 18.3563 0 41 0C63.6437 0 82 18.3563 82 41Z"/>
+                    <path class="video__control-arrow" d="M56.2921 41C57.8679 41.8074 57.8679 43.8257 56.2921 44.6331L35.0194 55.5324C33.4436 56.3397 31.4739 55.3306 31.4739 53.7158L31.4739 31.9172C31.4739 30.3025 33.4436 29.2933 35.0194 30.1007L56.2921 41Z"/>
+                </svg>
+            </button>
+        </div>
     </div>
 </section>
 <script type="module" src="./js/scripts.js"></script>
