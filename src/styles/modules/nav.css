@@ -52,6 +52,8 @@
 
 @media (min-width: 1280px) {
     nav {
+        padding-top: var(--space-xl);
+
         overflow: visible;
     }
 
@@ -70,6 +72,13 @@
 
     .nav__list {
         gap: var(--space-xxl);
+    }
+}
+
+
+@media (min-width: 1920px) {
+    .nav {
+        padding-top: var(--space-xxl);
     }
 }
 

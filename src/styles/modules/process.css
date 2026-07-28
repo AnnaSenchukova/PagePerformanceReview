@@ -60,6 +60,12 @@
     }
 }
 
+@media (min-width: 1280px) {
+    .process__list {
+        gap: 28px;
+    }
+}
+
 @media (max-width: 743px) {
     .process__list {
         display: flex;

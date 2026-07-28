@@ -35,14 +35,10 @@
   white-space: nowrap;
 }
 
-.text--button-base {
+.text--button-base,
+.text--button-large {
   font-size: 16px;
   line-height: 1.45;
-}
-
-.text--button-large {
-  font-size: 18px;
-  line-height: 1.25;
 }
 
 .text--button-accent {
@@ -51,6 +47,10 @@
 
 .text--button-alternate {
   color: var(--color-text-accent);
+}
+
+.text--button-disabled {
+  color: var(--color-text-light-fade);
 }
 
 .text--description {
@@ -78,7 +78,6 @@
 
 
 @media (min-width: 744px) {
-
   .text--display-heading {
     font-size: 36px;
   }
@@ -142,7 +141,7 @@
     line-height: 1.25;
   }
 
-  .text--description-rules {
+  .text--description-process {
     font-size: 16px;
     line-height: 1.45;
   }

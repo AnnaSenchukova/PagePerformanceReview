@@ -23,7 +23,7 @@
 
 
   /* Color Functional */
-  --color-page-bg: var(--color-gray-neutral-lightest);
+  --color-page-bg: var(--color-gray-neutral-light);
   --color-page-block-bg: var(--color-white);
   --color-item-bg: var(--color-white);
   --color-item-border: var(--color-gray-steel-medium);
@@ -33,6 +33,7 @@
   --color-text-light: var(--color-white);
   --color-text-dark: var(--color-dark);
   --color-text-accent: var(--color-accent-primary-dark);
+  --color-text-light-fade: rgba(255, 255, 255,0.3);
 
   --color-button-accent-bg: var(--color-accent-primary-dark);
   --color-button-accent-bg-hover: var(--color-accent-primary-light);

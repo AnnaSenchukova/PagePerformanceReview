@@ -13,6 +13,8 @@
 }
 
 .review__item {
+    position: relative;
+
     padding: var(--item-space-inset);
 
     background-color: var(--color-item-bg);
@@ -24,8 +26,6 @@
 
 .review__item--disabled {
     position: relative;
-
-    opacity: var(--opacity-disabled);
 }
 
 .review__item--disabled::before {
@@ -33,7 +33,7 @@
     position: absolute;
     top: 0;
     left: 0;
-    z-index: 100;
+    z-index: 10;
 
     display: block;
     width: 100%;
@@ -44,6 +44,10 @@
     position: relative;
 
     padding-top: 34px;
+}
+
+.review__article--disabled {
+    opacity: var(--opacity-disabled);
 }
 
 .review__article::before {
@@ -98,16 +102,15 @@
         display: none;
     }
 
-    .review__article::after {
+    .review__item::after {
         content: "";
         position: absolute;
-        bottom: -20px;
-        right: -20px;
+        bottom: 0;
+        right: 0;
 
         display: block;
         width: 50%;
-        height: 100%;
-        margin-top: 46px;
+        height: calc(100% - 46px);
 
         background-repeat: no-repeat;
         background-position: 100% 100%;
@@ -118,7 +121,7 @@
         pointer-events: none;
     }
 
-    .review__article--individual::after {
+    .review__item--individual::after {
         background-image: url('../../img/review-individual@1x.png');
         background-image: image-set(
                 url('../../img/review-individual@1x.webp') 1x,
@@ -128,7 +131,7 @@
         );
     }
 
-    .review__article--360::after {
+    .review__item--360::after {
         background-image: url('../../img/review-360@1x.png');
         background-image: image-set(
                 url('../../img/review-360@1x.webp') 1x,
@@ -136,9 +139,11 @@
                 url('../../img/review-360@1x.png') 1x,
                 url('../../img/review-360@2x.png') 2x
         );
+
+        opacity: var(--opacity-disabled);
     }
 
-    .review__article:hover::after {
+    .review__item:not(.review__item--disabled):hover::after {
         transform: scale(1.1);
     }
 
@@ -158,15 +163,16 @@
 }
 
 @media (min-width: 1920px) {
+    .review__list {
+        gap: var(--space-xxl);
+    }
+
     .review__item {
         padding: var(--space-inset-l);
     }
 
-    .review__article::after {
-        bottom: -30px;
-        right: -30px;
-
-        margin-top: 6px;
+    .review__item::after {
+        height: 100%;
     }
 
     .review__button {
